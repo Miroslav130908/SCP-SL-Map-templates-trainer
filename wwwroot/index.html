@@ -210,7 +210,7 @@
     </script>
     <!-- Main Menu Overlay -->
     <div id="mainMenu">
-        <h1 class="menu-title">SCP Template<br>Trainer</h1>
+        <h1 class="menu-title">Тренажер<br>Ориентирования SCP:SL</h1>
         <div class="menu-buttons">
             <button class="menu-btn" onclick="openLayouts()">Шаблоны зон</button>
             <button class="menu-btn" style="background: rgba(139, 92, 246, 0.2); border-color: #8b5cf6;" onclick="openTrainerApp()">Тренажёр</button>
@@ -294,20 +294,20 @@
             <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: center; margin-bottom: 1.5rem;">
                 <label style="color: white; font-weight: 600;">Легкая Зона (LCZ)</label>
                 <select id="lczNamingSelect" class="custom-select" >
-                    <option value="game">Как в игре</option>
-                    <option value="community">Комьюнити</option>
+                    <option value="game">Названия из файлов игры</option>
+                    <option value="community">Названия от комьюнити</option>
                 </select>
                 
                 <label style="color: white; font-weight: 600;">Тяжелая Зона (HCZ)</label>
                 <select id="hczNamingSelect" class="custom-select" >
-                    <option value="game">Как в игре</option>
-                    <option value="community">Комьюнити</option>
+                    <option value="game">Названия из файлов игры</option>
+                    <option value="community">Названия от комьюнити</option>
                 </select>
                 
                 <label style="color: white; font-weight: 600;">Офисная Зона (EZ)</label>
                 <select id="ezNamingSelect" class="custom-select" >
-                    <option value="game">Как в игре</option>
-                    <option value="community">Комьюнити</option>
+                    <option value="game">Названия из файлов игры</option>
+                    <option value="community">Названия от комьюнити</option>
                 </select>
             </div>
 
@@ -325,7 +325,7 @@
                     <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_LCZ_Curve" class="hl-check"> Повороты</label>
                     <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_LCZ_TShape" class="hl-check"> Тройники</label>
                     <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_LCZ_Cross" class="hl-check"> Перекрёстки</label>
-                    <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_LCZ_DeadEnd" class="hl-check"> Тупики</label>
+                    <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_LCZ_DeadEnd" class="hl-check"> Ключ. комн.</label>
                 </div>
                 <div>
                     <h3 style="color: #ef4444; margin-bottom: 0.5rem; font-size: 1rem;">HCZ</h3>
@@ -333,7 +333,7 @@
                     <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_HCZ_Curve" class="hl-check"> Повороты</label>
                     <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_HCZ_TShape" class="hl-check"> Тройники</label>
                     <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_HCZ_Cross" class="hl-check"> Перекрёстки</label>
-                    <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_HCZ_DeadEnd" class="hl-check"> Тупики</label>
+                    <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_HCZ_DeadEnd" class="hl-check"> Ключ. комн.</label>
                 </div>
                 <div>
                     <h3 style="color: #10b981; margin-bottom: 0.5rem; font-size: 1rem;">EZ</h3>
@@ -341,7 +341,7 @@
                     <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_EZ_Curve" class="hl-check"> Повороты</label>
                     <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_EZ_TShape" class="hl-check"> Тройники</label>
                     <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_EZ_Cross" class="hl-check"> Перекрёстки</label>
-                    <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_EZ_DeadEnd" class="hl-check"> Тупики</label>
+                    <label style="display: block; color: var(--text-secondary); margin-bottom: 0.3rem;"><input type="checkbox" id="hl_EZ_DeadEnd" class="hl-check"> Ключ. комн.</label>
                 </div>
             </div>
 
@@ -396,20 +396,20 @@
                 <div style="display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: center; margin-bottom: 1.5rem;">
                     <label style="color: white; font-weight: 600;">Легкая Зона (LCZ)</label>
                     <select id="drawLczNamingSelect" class="custom-select" onchange="saveDrawSettings()">
-                        <option value="game">Как в игре</option>
-                        <option value="community">Комьюнити</option>
+                        <option value="game">Названия из файлов игры</option>
+                        <option value="community">Названия от комьюнити</option>
                     </select>
                     
                     <label style="color: white; font-weight: 600;">Тяжелая Зона (HCZ)</label>
                     <select id="drawHczNamingSelect" class="custom-select" onchange="saveDrawSettings()">
-                        <option value="game">Как в игре</option>
-                        <option value="community">Комьюнити</option>
+                        <option value="game">Названия из файлов игры</option>
+                        <option value="community">Названия от комьюнити</option>
                     </select>
                     
                     <label style="color: white; font-weight: 600;">Офисная Зона (EZ)</label>
                     <select id="drawEzNamingSelect" class="custom-select" onchange="saveDrawSettings()">
-                        <option value="game">Как в игре</option>
-                        <option value="community">Комьюнити</option>
+                        <option value="game">Названия из файлов игры</option>
+                        <option value="community">Названия от комьюнити</option>
                     </select>
                 </div>
 
@@ -455,7 +455,7 @@
                     <span style="color: #b45309;">📖</span> Введение
                 </h2>
                 <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-                    У каждой зоны в игре (кроме поверхности) есть свои уникальные шаблоны, по которым она генерируется. Шаблон — это своеобразный <strong>«скелет»</strong> зоны. Он не состоит из конкретных комнат, а лишь задаёт её форму: <span style="color: #94a3b8;">повороты, прямые коридоры, тупики, развилки и перекрёстки</span>.
+                    У каждой зоны в игре (кроме поверхности) есть свои уникальные шаблоны, по которым она генерируется. Шаблон — это своеобразный <strong>«скелет»</strong> зоны. Он не состоит из конкретных комнат, а лишь задаёт её форму: <span style="color: #94a3b8;">повороты, прямые коридоры, ключевые комнаты (тупики), развилки и перекрёстки</span>.
                 </p>
                 <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
                     С развитием игры шаблоны менялись, и на данный момент (в версии <strong>14.2.7</strong>) у Лёгкой и Офисной зон есть по <strong style="color: #f59e0b;">5</strong> возможных шаблонов, а у Тяжёлой зоны — <strong style="color: #ef4444;">10</strong>.
@@ -522,7 +522,7 @@
                     <li><strong style="color: #f8fafc;">HC</strong> — Поворот</li>
                 </ul>
                 <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-                    Особые комнаты тоже могут быть прямыми (например, <em>VT-00</em>, <em>AL-01/02</em>), но в основном они представляют собой <strong>Тупики</strong> (<em>#914</em>, <em>GR-18</em>, <em>PT-00</em> и т.д.). В дальнейшем будем обозначать их сокращением <strong style="color: #ef4444;">Туп</strong>.
+                    Особые комнаты тоже могут быть прямыми (например, <em>VT-00</em>, <em>AL-01/02</em>), но в основном они представляют собой <strong>Ключевые комнаты (тупики)</strong> (<em>#914</em>, <em>GR-18</em>, <em>PT-00</em> и т.д.). В дальнейшем будем обозначать их сокращением <strong style="color: #ef4444;">Ключ</strong>.
                 </p>
                 
                 <h3 style="color: #fcd34d; font-size: 1.05rem; margin-bottom: 0.5rem; margin-top: 1.5rem;">Как быстро определить шаблон?</h3>
@@ -536,7 +536,7 @@
                     <ul style="color: var(--text-secondary); font-size: 0.95rem; padding-left: 1.5rem; margin-bottom: 0;">
                         <li>Тройник (IT) ➔ шаблон <strong>Clothes (1)</strong></li>
                         <li>Прямая (HS) ➔ шаблон <strong>Controller (3)</strong></li>
-                        <li>Тупик (914, GR-18...) ➔ шаблон <strong>Skull (5)</strong></li>
+                        <li>Ключ. комн. (914, GR-18...) ➔ шаблон <strong>Skull (5)</strong></li>
                     </ul>
                 </div>
 
@@ -571,7 +571,7 @@
                     </div>
                     <div style="background: rgba(0,0,0,0.2); padding: 0.5rem; text-align: center; border-radius: 4px; border: 1px solid rgba(148,163,184,0.1);">
                         <span style="color: #94a3b8; font-size: 0.8rem; display: block;">Skull (5)</span>
-                        <strong style="color: white;">IX ➔ <span style="color: #ef4444;">Туп</span></strong>
+                        <strong style="color: white;">IX ➔ <span style="color: #ef4444;">Ключ</span></strong>
                     </div>
                 </div>
 
@@ -792,12 +792,12 @@
                 <h3 style="color: #fcd34d; font-size: 1.1rem; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid rgba(252, 211, 77, 0.2);">Лёгкая Зона (LCZ)</h3>
                 <div style="display: flex; flex-direction: column; gap: 0.8rem; margin-bottom: 2rem;">
                     <div style="background: rgba(0,0,0,0.25); padding: 1rem; border-radius: 6px; border-left: 2px solid #f59e0b;">
-                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>#914</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Тупик]</span></p>
+                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>#914</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Ключевая комната]</span></p>
                         <p style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 0.5rem;">Главная комната для прокачки снаряжения.</p>
                         <p style="color: #fbbf24; font-size: 0.85rem; margin: 0;"><em>Тактика:</em> Прокачка до Красной карты (для побега и получения SCP-вещей / Micro H.I.D.) или быстрая прокачка до карты Охранника для лута Оружейной.</p>
                     </div>
                     <div style="background: rgba(0,0,0,0.25); padding: 1rem; border-radius: 6px; border-left: 2px solid #f59e0b;">
-                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>GR-18, TC-01, PC-15, PT-00 (173)</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Тупики]</span></p>
+                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>GR-18, TC-01, PC-15, PT-00 (173)</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Ключевые комнаты]</span></p>
                         <p style="color: #94a3b8; font-size: 0.9rem; margin-bottom: 0.5rem;">Точки спавна ключ-карт (Учёного/Менеджера), медикаментов и фонарика.</p>
                         <p style="color: #fbbf24; font-size: 0.85rem; margin: 0;"><em>Тактика:</em> За Учёного найти карту Менеджера зоны и сразу сбежать в HCZ, либо улучшить её до Охранника/Менеджера комплекса для открытия Оружейной и побега.</p>
                     </div>
@@ -807,7 +807,7 @@
                         <p style="color: #fbbf24; font-size: 0.85rem; margin: 0;"><em>Тактика:</em> В Оранжерее можно эффективно прятаться за стеклом (особенно круто работает в новогодних обновлениях за ёлками!).</p>
                     </div>
                     <div style="background: rgba(0,0,0,0.25); padding: 1rem; border-radius: 6px; border-left: 2px solid #f59e0b;">
-                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>Оружейная (Арсенал)</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Тупик]</span></p>
+                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>Оружейная (Арсенал)</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Ключевая комната]</span></p>
                         <p style="color: #fbbf24; font-size: 0.85rem; margin: 0;"><em>Тактика:</em> Получить фугасную гранату для выбивания дверей (особенно полезно против SCP-079 или для взрыва двери арсенала Micro H.I.D. в HCZ).</p>
                     </div>
                 </div>
@@ -816,7 +816,7 @@
                 <h3 style="color: #fca5a5; font-size: 1.1rem; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid rgba(252, 165, 165, 0.2);">Тяжёлая Зона (HCZ)</h3>
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.8rem; margin-bottom: 2rem;">
                     <div style="background: rgba(0,0,0,0.25); padding: 1rem; border-radius: 6px; border-left: 2px solid #ef4444;">
-                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>Спавн 106 и 096</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Тупики]</span></p>
+                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>Спавн 106 и 096</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Ключевые комнаты]</span></p>
                         <p style="color: #fbbf24; font-size: 0.85rem; margin: 0;"><em>Тактика:</em> За жёлтую карту можно получить карту оперативника МОГ или револьвер. Можно открыть гранату/SCP-предметы для добычи Micro H.I.D.</p>
                     </div>
                     <div style="background: rgba(0,0,0,0.25); padding: 1rem; border-radius: 6px; border-left: 2px solid #ef4444;">
@@ -857,11 +857,11 @@
                 <h3 style="color: #6ee7b7; font-size: 1.1rem; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid rgba(110, 231, 183, 0.2);">Офисная Зона (EZ)</h3>
                 <div style="display: flex; flex-direction: column; gap: 0.8rem;">
                     <div style="background: rgba(0,0,0,0.25); padding: 1rem; border-radius: 6px; border-left: 2px solid #10b981;">
-                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>Гейт-А / Гейт-Б</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Тупики]</span></p>
+                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>Гейт-А / Гейт-Б</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Ключевые комнаты]</span></p>
                         <p style="color: #94a3b8; font-size: 0.9rem; margin: 0;">Просто выходы на улицу. Очевидно, крайне полезные!</p>
                     </div>
                     <div style="background: rgba(0,0,0,0.25); padding: 1rem; border-radius: 6px; border-left: 2px solid #10b981;">
-                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>Убежище (Shelter)</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Тупик]</span></p>
+                        <p style="margin: 0 0 0.5rem 0; color: white;"><strong>Убежище (Shelter)</strong> <span style="color: #ef4444; font-size: 0.85rem; margin-left: 0.5rem;">[Ключевая комната]</span></p>
                         <p style="color: #94a3b8; font-size: 0.9rem; margin: 0;">Идеальное место: здесь есть стол для настройки обвесов оружия и <strong>нет камер SCP-079</strong>.</p>
                     </div>
                     <div style="background: rgba(0,0,0,0.25); padding: 1rem; border-radius: 6px; border-left: 2px solid #10b981;">
@@ -1014,22 +1014,22 @@
                     <div style="display: flex; justify-content: space-between; align-items: center;">
                         <label style="color: var(--text-secondary); font-size: 0.9rem;">LCZ:</label>
                         <select id="fogLczNamingSelect" class="custom-select" onchange="localStorage.setItem('fogLczNaming', this.value);">
-                            <option value="game">Как в игре</option>
-                            <option value="community">Комьюнити</option>
+                            <option value="game">Названия из файлов игры</option>
+                            <option value="community">Названия от комьюнити</option>
                         </select>
                     </div>
                     <div style="display: flex; justify-content: space-between; align-items: center;">
                         <label style="color: var(--text-secondary); font-size: 0.9rem;">HCZ:</label>
                         <select id="fogHczNamingSelect" class="custom-select" onchange="localStorage.setItem('fogHczNaming', this.value);">
-                            <option value="game">Как в игре</option>
-                            <option value="community">Комьюнити</option>
+                            <option value="game">Названия из файлов игры</option>
+                            <option value="community">Названия от комьюнити</option>
                         </select>
                     </div>
                     <div style="display: flex; justify-content: space-between; align-items: center;">
                         <label style="color: var(--text-secondary); font-size: 0.9rem;">EZ:</label>
                         <select id="fogEzNamingSelect" class="custom-select" onchange="localStorage.setItem('fogEzNaming', this.value);">
-                            <option value="game">Как в игре</option>
-                            <option value="community">Комьюнити</option>
+                            <option value="game">Названия из файлов игры</option>
+                            <option value="community">Названия от комьюнити</option>
                         </select>
                     </div>
                 </div>
@@ -1261,7 +1261,7 @@
         <div class="menu-buttons" style="background: rgba(30, 41, 59, 0.95); padding: 2rem; border-radius: 12px; border: 1px solid rgba(148, 163, 184, 0.2); width: 80%; max-width: 600px; text-align: center;">
             <h1 class="menu-title" style="margin-bottom: 1rem; font-size: 2rem; color: #8b5cf6;">О программе</h1>
             <p style="color: #cbd5e1; font-size: 1.1rem; line-height: 1.6; margin-bottom: 1rem;">
-                <strong>SCP Template Trainer</strong> — это тренажер по ориентированию и пониманию генерации карт в игре SCP: Secret Laboratory.
+                <strong>SCP: SL Orientation Trainer</strong> — это тренажер по ориентированию и пониманию генерации карт в игре SCP: Secret Laboratory.
             </p>
             <p style="color: #94a3b8; font-size: 1rem; line-height: 1.5; margin-bottom: 1.5rem;">
                 Этот проект создан для того, чтобы помочь игрокам научиться читать карту, понимать шаблоны комнат (layouts) и быстро ориентироваться в лабиринтах Фонда. 

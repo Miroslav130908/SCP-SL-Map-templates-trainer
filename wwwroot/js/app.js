@@ -1,5 +1,6 @@
 
 let drawGlobalTimerId = null;
+let drawRevealTimeout = null;
 
 function openAboutModal() {
     let modal = document.getElementById('aboutModal');
@@ -1461,6 +1462,7 @@ wrapper.addEventListener('mousedown', (e) => {
         }
         drawRevealMode = false;
         wrapper.style.cursor = 'grab';
+        closeDrawToast();
         return;
     }
 
@@ -4000,3 +4002,23 @@ function exitDrawGame() {
 // ==================== END DRAW MODE ====================
 
 wrapper.addEventListener('contextmenu', e => { if (typeof isDrawMode !== 'undefined' && isDrawMode) e.preventDefault(); });
+
+function startDrawRevealRoom() {
+    if (typeof isDrawMode === 'undefined' || !isDrawMode || drawRevealMode) return;
+    drawRevealMode = true;
+    showDrawToast("Выберите комнату, которую хотите открыть", false);
+    document.getElementById('drawToast').style.borderColor = '#38bdf8';
+    document.getElementById('drawToastBar').style.backgroundColor = '#38bdf8';
+    
+    let wrapper = document.getElementById('mapWrapper');
+    if (wrapper) wrapper.style.cursor = 'crosshair';
+
+    if (drawRevealTimeout) clearTimeout(drawRevealTimeout);
+    drawRevealTimeout = setTimeout(() => {
+        if (drawRevealMode) {
+            drawRevealMode = false;
+            if (wrapper) wrapper.style.cursor = 'grab';
+            closeDrawToast();
+        }
+    }, 5000);
+}
